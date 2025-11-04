@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* layout helpers */
+.container-page { @apply max-w-7xl mx-auto px-4; }
+
+/* dark mode support */
+.dark {
+  color-scheme: dark;
+}
+
+
